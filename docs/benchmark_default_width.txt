@@ -1,0 +1,2 @@
+default width(16/10) depth5 use_tt=False: nodes=3095 hits=0 time=0.469s value=119200
+default width(16/10) depth5 use_tt=True: nodes=2781 hits=71 time=0.421s value=119200
