@@ -1,5 +1,7 @@
 # GomokuAI —— 五子棋 AI（Alpha-Beta 搜索 + 置换表）
 
+仓库地址：https://github.com/universerM/GomokuAI
+
 一个用 **纯 Python 标准库** 实现的五子棋 AI 与对弈程序：核心搜索、评估、棋盘逻辑与界面完全分离，
 附带 52 个自动化测试和可复现的性能对比实验。项目目标是把《数据结构与算法》课程中的
 **搜索、剪枝、哈希、增量维护、复杂度分析** 落到一个可以玩、可以验证、可以讲清楚的完整项目里。
@@ -48,7 +50,7 @@
 **运行时零第三方依赖**（仅标准库，含 tkinter）；测试需要 pytest。
 
 ```bash
-git clone <仓库地址> && cd GomokuAI
+git clone https://github.com/universerM/GomokuAI.git && cd GomokuAI
 python -m pip install -r requirements.txt   # 仅 pytest，运行程序本身不需要
 ```
 

@@ -1,10 +1,10 @@
 # 课程大作业提交文档：GomokuAI 五子棋 AI
 
 - **姓名：** 马启景
-- **院系：** 【请填写院系】
+- **院系：** 信息科学技术学院
 - **课程：** 数据结构与算法（2026 秋季）
 - **项目名称：** GomokuAI —— 五子棋 AI（Alpha-Beta 搜索 + 置换表）
-- **GitHub 仓库：** 【创建仓库后填写，如 https://github.com/<用户名>/GomokuAI】
+- **GitHub 仓库：** https://github.com/universerM/GomokuAI
 - **提交版本：** 标签 `v1.0.0`（评阅时以 `git checkout v1.0.0` 为准）
 - **在线演示：** 无（本地命令行 + Tkinter 界面，运行方式见下）
 
@@ -79,4 +79,4 @@ Alpha-Beta 理想排序 O(b^(d/2))，实测深度 4 节点数 4681→438（开�
 - [x] 原始 Markdown 附件（本文件）
 - [x] 仓库 README、源码、测试、示例、设计文档、协作记录、截图与实验数据
 - [x] 提交版本信息（标签 v1.0.0）
-- [ ] GitHub 仓库链接（创建仓库并 push 后回填本文件与 PDF）
+- [x] GitHub 仓库链接（已推送 main 与标签 v1.0.0）
